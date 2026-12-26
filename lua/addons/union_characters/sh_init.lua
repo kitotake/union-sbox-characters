@@ -5,3 +5,7 @@ UnionFramework.Modules.Register("union_characters", {
 })
 
 UnionFramework.Characters = UnionFramework.Characters or {}
+
+UnionFramework.Modules.Initialize("union_characters", "shared", function()
+	UnionFramework.Log.Info("characters", "shared module ready")
+end)

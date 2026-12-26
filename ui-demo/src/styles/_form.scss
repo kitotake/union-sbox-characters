@@ -1,0 +1,15 @@
+@use "tokens" as *;
+
+.button {
+  font: inherit; padding: 0.4rem 0.8rem; border: 2px solid $ink; border-radius: 0.3rem; background: $light; color: $ink; cursor: pointer;
+  &--primary { background: $violet; border-color: $violet; color: $light; }
+  &--danger { background: $stamp; border-color: $stamp; color: $light; }
+}
+.form {
+  margin-top: 2rem; padding: $gap; border-radius: 0.6rem; background: $paper; color: $ink;
+  display: flex; flex-wrap: wrap; align-items: end; gap: $gap;
+  h2, &__error { flex-basis: 100%; margin: 0; font-size: 1.1rem; }
+  &__field { display: grid; flex: 1 1 12rem; }
+  &__field input { font: inherit; padding: 0.4rem; border: 2px solid $ink; border-radius: 0.3rem; }
+  &__error { color: $stamp; font-size: 1rem; }
+}

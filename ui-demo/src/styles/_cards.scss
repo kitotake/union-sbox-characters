@@ -1,0 +1,17 @@
+@use "tokens" as *;
+
+.selection { list-style: none; padding: 0; display: grid; gap: $gap; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+.card {
+  position: relative;
+  padding: $gap;
+  border-radius: 0.6rem;
+  border-top: 0.9rem solid $violet;
+  background: $paper repeating-radial-gradient(circle at 100% 0, transparent 0 9px, rgba($violet, 0.1) 9px 10px);
+  color: $ink;
+
+  &--active { box-shadow: 0 0 0 3px #f2c14e; }
+  &__name { font-weight: 400; font-size: 1.35rem; margin: 0 0 2.5rem; overflow-wrap: anywhere; }
+  &__name strong { display: block; }
+  &__stamp { position: absolute; right: $gap; bottom: 3.5rem; margin: 0; padding: 0 0.6rem; border: 3px double $stamp; color: $stamp; font-weight: 700; transform: rotate(-8deg); }
+  &__actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+}
